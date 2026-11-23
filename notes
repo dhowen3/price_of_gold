@@ -1,3 +1,15 @@
 notes:
 AISC (index - cost to produce per oz of gold) starts in 2013
 more notes 2 follow
+
+the 7 independent variables i have in my project proposal:
+fear/optimism (vix)
+oil prices
+euro vs. dollar strength
+fhfa house price index
+t-bill interest rates
+geopolitical risk index
+cost of producing gold 
+
+i have all except the last as of today, nov 23rd. there does not seem to be an unbroken index for cost of producing gold.
+maybe just replace it with SPY? that way none of the 7 dependent variables are DIRECTLY associated with gold. this may be more consistent anyway.
