@@ -1,0 +1,23 @@
+dixie
+https://finance.yahoo.com/quote/DX-Y.NYB/history/?frequency=1mo&period1=631152000&period2=1795470634
+
+oil price index
+https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RWTC&f=M
+
+house price index
+https://www.fhfa.gov/data/hpi/datasets?tab=quarterly-data
+
+t-bill 3 month rates
+https://fred.stlouisfed.org/series/dgs3mo
+
+gold price per troy oz
+https://goldprice.com/gold-price-history
+
+vix index
+https://finance.yahoo.com/quote/%5EVIX/history/?period1=631267200&period2=1794965570&frequency=1mo
+
+geopolitical risk index
+https://www.matteoiacoviello.com/gpr.htm
+
+nasdaq100
+https://fred.stlouisfed.org/series/NASDAQ100
