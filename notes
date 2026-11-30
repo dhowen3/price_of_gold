@@ -13,3 +13,6 @@ cost of producing gold
 
 i have all except the last as of today, nov 23rd. there does not seem to be an unbroken index for cost of producing gold.
 maybe just replace it with SPY? that way none of the 7 dependent variables are DIRECTLY associated with gold. this may be more consistent anyway.
+
+regression call
+full_model <- lm(collated$`cost per troy oz` ~ collated$`Observation #` + collated$'vix close' + collated$'3 month t-bill interest rate' + collated$'dixie close' + collated$'wti spot oil price' + collated$'gpr|' + collated$'nasdaq_100|')
