@@ -17,3 +17,4 @@ maybe just replace it with SPY? that way none of the 7 dependent variables are D
 regression calls
 full_model <- lm(cost_per_troy_oz ~ observation_num + vix_close + three_mo_t_bill_interest_rate + dixie_close + wti_spot_oil_price + gpr + nasdaq_100, data=collated)
 full_model_training <- lm(cost_per_troy_oz ~ observation_num + vix_close + three_mo_t_bill_interest_rate + dixie_close + wti_spot_oil_price + gpr + nasdaq_100, data=collated_minus_2025_and_26)
+chosen_model_training <- lm(cost_per_troy_oz ~ observation_num + nasdaq_100 + dixie_close + three_mo_t_bill_interest_rate + wti_spot_oil_price, data = collated_minus_2025_and_26)
